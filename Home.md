@@ -6,6 +6,7 @@
 3. Zapis do bazy
 - użytkownicy (Imię, Nazwisko, Email) - w razie wygranej wysłanie maila
 - konto (Użytkownik, Stan konta)
+- archiwum kuponów (Numer losowania, Wybrane liczby
 - archiwum losowań (Numer losowania, Data losowania, Wylosowane numery, Ilość wygranych) - ograniczenie do 100 pozycji
 - ukryte archiwum (Wysokość wygranej, Użytkownik)
 - aktywność użytkowników (łączna ilość puszczony zakładów, Suma wygranych , Kwota wydana dotychczas)
